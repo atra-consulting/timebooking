@@ -54,5 +54,11 @@
     "jsdom": "^27.1.0",
     "typescript": "~5.9.2",
     "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "minimatch": "^11.0.8",
+    "glob": "^14.0.6",
+    "tar": "^8.0.2"
   }
 }
