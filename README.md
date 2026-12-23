@@ -47,7 +47,7 @@ Das Start-Skript prüft automatisch Node.js-Version, Dependencies, Ports und `.e
 
 ## Voraussetzungen
 
-- **Node.js >= 20** und **npm >= 10** ([nodejs.org](https://nodejs.org/))
+- **Node.js >= 22** und **npm >= 10** ([nodejs.org](https://nodejs.org/))
 - **Google Cloud Projekt** (nur für Google Calendar Import – siehe [SETUP.md](SETUP.md))
 
 ## Was kann die App?

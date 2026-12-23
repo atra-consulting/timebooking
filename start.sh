@@ -61,14 +61,14 @@ echo ""
 # ─── 1. Node.js prüfen ───────────────────────────────────
 if ! command -v node &> /dev/null; then
   die "Node.js ist nicht installiert.
-       Installiere Node.js >= 20: https://nodejs.org/
-       Oder via nvm: nvm install 20"
+       Installiere Node.js >= 22: https://nodejs.org/
+       Oder via nvm: nvm install 22"
 fi
 
 NODE_VERSION=$(node -v | sed 's/v//' | cut -d. -f1)
-if [ "$NODE_VERSION" -lt 20 ]; then
-  die "Node.js v${NODE_VERSION} erkannt – mindestens v20 erforderlich.
-       Aktualisiere mit: nvm install 20 && nvm use 20"
+if [ "$NODE_VERSION" -lt 22 ]; then
+  die "Node.js v${NODE_VERSION} erkannt – mindestens v22 erforderlich.
+       Aktualisiere mit: nvm install 22 && nvm use 22"
 fi
 ok "Node.js $(node -v)"
 
